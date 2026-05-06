@@ -1,0 +1,31 @@
+{
+  "variantName": "cards-stories",
+  "baseBlock": "cards",
+  "version": "1.0.0",
+  "created": "2026-04-13T13:00:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.astellas.com/en",
+    "originPage": "Astellas global homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "spacious",
+    "purpose": "article-stories",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "3-column grid with image + tags + title + link",
+    "buttonCount": 1,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": ["article/story listings", "news card grids", "blog post previews"],
+    "notSuitableFor": ["product cards", "icon-based feature grids"]
+  },
+  "usage": {
+    "pagesUsing": ["/en"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-13T13:00:00.000Z"
+  }
+}

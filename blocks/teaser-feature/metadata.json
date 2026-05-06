@@ -1,0 +1,31 @@
+{
+  "variantName": "teaser-feature",
+  "baseBlock": "teaser",
+  "version": "1.0.0",
+  "created": "2026-04-13T13:00:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.astellas.com/en",
+    "originPage": "Astellas global homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "compact",
+    "purpose": "focus-area",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "image + heading + description + CTA",
+    "buttonCount": 1,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": ["feature area cards", "stacked content cards", "service/product showcase"],
+    "notSuitableFor": ["hero sections", "background image layouts"]
+  },
+  "usage": {
+    "pagesUsing": ["/en"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-13T13:00:00.000Z"
+  }
+}

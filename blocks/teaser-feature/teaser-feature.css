@@ -1,0 +1,96 @@
+/* Teaser Feature – white overlay card for Medicines/R&D sections */
+
+main .teaser-feature {
+  background: var(--color-white);
+  text-align: left;
+  border: none;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 2px 16px rgb(0 0 0 / 10%);
+}
+
+/* Hide empty image row inside block */
+main .teaser-feature > div:first-child {
+  display: none;
+}
+
+main .teaser-feature > div:last-child {
+  padding: 0;
+}
+
+main .teaser-feature h2 {
+  font-family: var(--heading-font-family);
+  font-weight: 400;
+  font-size: 1.5rem;
+  line-height: 1.3;
+  color: var(--color-text-gray);
+  margin: 0 0 12px;
+}
+
+main .teaser-feature p {
+  color: var(--color-text-secondary);
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  margin: 0 0 24px;
+}
+
+/* Tertiary CTA: gray text + crimson circle arrow */
+main .teaser-feature .button-container {
+  margin: 0;
+}
+
+main .teaser-feature a.button:any-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text-secondary);
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  background: none;
+  border: none;
+  padding: 0;
+  text-transform: none;
+  letter-spacing: normal;
+  transition: color 0.3s ease;
+}
+
+main .teaser-feature a.button:any-link::after {
+  content: '\2192';
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--color-crimson);
+  color: var(--color-white);
+  font-size: 0.875rem;
+  flex-shrink: 0;
+  transition: background-color 0.3s ease;
+  position: static;
+  transform: none;
+}
+
+main .teaser-feature a.button:any-link:hover {
+  color: var(--color-text-gray);
+  background: none;
+  border: none;
+  transform: none;
+  box-shadow: none;
+}
+
+main .teaser-feature a.button:any-link:hover::after {
+  background-color: var(--color-crimson-hover);
+  transform: none;
+}
+
+@media (width >= 900px) {
+  main .teaser-feature {
+    padding: 40px;
+  }
+
+  main .teaser-feature h2 {
+    font-size: 1.75rem;
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "templates": [
+    {
+      "name": "homepage",
+      "urls": [
+        "https://www.astellas.com/en"
+      ],
+      "description": "Astellas global homepage with hero, featured content, and corporate messaging",
+      "blocks": [
+        {
+          "name": "hero-corporate",
+          "instances": [
+            ".section-container.cmp-full-width-section.top-padding-l:has(h1)"
+          ]
+        },
+        {
+          "name": "teaser-announcement",
+          "instances": [
+            "#card-fe7e6c4047"
+          ]
+        },
+        {
+          "name": "cards-stories",
+          "instances": [
+            "#card-d2b9b1c774",
+            "#card-1b2a340527",
+            "#card-b6d7db8818"
+          ]
+        },
+        {
+          "name": "teaser-highlight",
+          "instances": [
+            "#card-b94f57dafe"
+          ]
+        },
+        {
+          "name": "teaser-feature",
+          "instances": [
+            ".cmp-teaser-content-block"
+          ]
+        },
+        {
+          "name": "teaser-banner",
+          "instances": [
+            "#card-411bc01da6"
+          ]
+        }
+      ],
+      "sections": [
+        {
+          "id": "section-1",
+          "name": "Hero",
+          "selector": ".section-container.cmp-full-width-section.top-padding-l:has(h1)",
+          "style": null,
+          "blocks": [
+            "hero-corporate"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-2",
+          "name": "Featured Announcement",
+          "selector": ".section-container.cmp-bgcolor--primary-mid",
+          "style": null,
+          "blocks": [
+            "teaser-announcement"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-3",
+          "name": "Our Stories",
+          "selector": "#container-04d258644f",
+          "style": null,
+          "blocks": [
+            "cards-stories"
+          ],
+          "defaultContent": [
+            "#container-04d258644f h2"
+          ]
+        },
+        {
+          "id": "section-4",
+          "name": "About Astellas",
+          "selector": ".section-container.bottom-padding-l.top-padding-l:has(#card-b94f57dafe)",
+          "style": "crimson-red",
+          "blocks": [
+            "teaser-highlight"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-5",
+          "name": "Focus Areas",
+          "selector": "#container-a5b84ee052",
+          "style": null,
+          "blocks": [
+            "teaser-feature"
+          ],
+          "defaultContent": []
+        },
+        {
+          "id": "section-6",
+          "name": "Careers",
+          "selector": ".section-container.bottom-padding-l.top-padding-l:has(#card-411bc01da6)",
+          "style": null,
+          "blocks": [
+            "teaser-banner"
+          ],
+          "defaultContent": []
+        }
+      ]
+    }
+  ]
+}

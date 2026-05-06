@@ -1,0 +1,168 @@
+/* Cards Stories – stacked horizontal cards matching original Astellas design */
+
+/* Section-level: stacked vertically, constrained to grid width */
+.cards-stories-container > .cards-stories-wrapper {
+  max-width: var(--grid-container-width);
+  margin: 0 auto 24px;
+  padding: 0 var(--content-padding-inline);
+}
+
+.cards-stories-container > .default-content-wrapper {
+  max-width: var(--grid-container-width);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cards-stories > ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* Card: rounded white card with shadow (original: 22px radius, shadow matching site) */
+.cards-stories > ul > li {
+  background-color: var(--color-white);
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: rgb(81 81 112 / 20%) 0 11px 44px 0;
+  transition: box-shadow 0.3s ease;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-rows: auto auto auto;
+}
+
+.cards-stories > ul > li:hover {
+  box-shadow: rgb(81 81 112 / 30%) 0 14px 50px 0;
+}
+
+/* Image: padded inside card with rounded corners */
+.cards-stories .cards-stories-card-image {
+  padding: 22px 22px 0;
+  line-height: 0;
+}
+
+.cards-stories > ul > li img {
+  width: 100%;
+  aspect-ratio: 5 / 4;
+  object-fit: cover;
+  border-radius: 16px;
+}
+
+/* Tags: original = #f5f5f5 bg, 6px radius, 16px font, 6px 11px padding */
+.cards-stories-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 20px 22px 12px;
+}
+
+.cards-stories-tag {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text-secondary);
+  background-color: #f5f5f5;
+  border-radius: 6px;
+  padding: 6px 11px;
+  display: inline-block;
+  line-height: 1.4;
+}
+
+/* Body: title + CTA */
+.cards-stories .cards-stories-card-body {
+  padding: 4px 22px 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/* Title: original = Noto Serif, 31px, 400 weight, gray */
+.cards-stories .cards-stories-card-body h3 {
+  font-family: var(--heading-font-family);
+  font-weight: 400;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  color: var(--color-text-gray);
+  margin: 0;
+  padding-bottom: 16px;
+}
+
+/* Read article CTA: original = 20px, 600 weight, gray text + crimson arrow */
+.cards-stories .cards-stories-card-body .button-container {
+  margin: auto 0 0;
+  text-align: right;
+}
+
+.cards-stories .cards-stories-card-body a.button:any-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-text-secondary);
+  font-weight: 600;
+  font-size: 1.25rem;
+  text-decoration: none;
+  background: none;
+  border: none;
+  padding: 0;
+  text-transform: none;
+  letter-spacing: normal;
+  transition: color 0.3s ease;
+}
+
+.cards-stories .cards-stories-card-body a.button:any-link::after {
+  content: '\2192';
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--color-crimson);
+  color: var(--color-white);
+  font-size: 1rem;
+  flex-shrink: 0;
+  transition: background-color 0.3s ease;
+  position: static;
+  transform: none;
+}
+
+.cards-stories .cards-stories-card-body a.button:any-link:hover {
+  color: var(--color-text-gray);
+  background: none;
+  border: none;
+  transform: none;
+  box-shadow: none;
+}
+
+.cards-stories .cards-stories-card-body a.button:any-link:hover::after {
+  background-color: var(--color-crimson-hover);
+  transform: none;
+}
+
+/* Desktop: horizontal card — image + tags left, body right */
+@media (width >= 900px) {
+  .cards-stories > ul > li {
+    grid-template-columns: 35% 1fr;
+    grid-template-rows: 1fr auto;
+  }
+
+  .cards-stories .cards-stories-card-image {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .cards-stories-tags {
+    grid-column: 1;
+    grid-row: 2;
+  }
+
+  .cards-stories .cards-stories-card-body {
+    grid-column: 2;
+    grid-row: 1 / 3;
+    padding: 32px;
+  }
+
+  .cards-stories .cards-stories-card-body h3 {
+    font-size: 1.95rem;
+    line-height: 1.2;
+  }
+}

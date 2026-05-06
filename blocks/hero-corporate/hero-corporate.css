@@ -1,0 +1,121 @@
+/* Hero Corporate – split layout: text left, image/video right */
+
+.hero-corporate-container .hero-corporate-wrapper {
+  max-width: unset;
+  padding: 0;
+}
+
+.hero-corporate {
+  display: flex;
+  flex-direction: column-reverse;
+  min-height: 400px;
+  overflow: hidden;
+  background-color: var(--color-white);
+}
+
+/* Row 1 (in DOM): image — displayed on the right */
+.hero-corporate > div:first-child {
+  flex: 1 1 50%;
+  line-height: 0;
+}
+
+.hero-corporate > div:first-child picture,
+.hero-corporate > div:first-child img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Row 2 (in DOM): text — displayed on the left */
+.hero-corporate > div:last-child {
+  flex: 1 1 50%;
+  display: flex;
+  align-items: center;
+  padding: 40px 24px;
+}
+
+.hero-corporate > div:last-child > div {
+  max-width: 520px;
+}
+
+.hero-corporate h1 {
+  font-family: var(--heading-font-family);
+  font-size: 2.2rem;
+  font-weight: 400;
+  line-height: 1.2;
+  color: var(--color-text-gray);
+  margin: 0 0 16px;
+}
+
+.hero-corporate p {
+  color: var(--color-text-secondary);
+  font-size: 1.125rem;
+  line-height: 1.6;
+  margin: 0 0 24px;
+}
+
+/* Buttons: inline side-by-side, left-aligned */
+.hero-corporate .button-container {
+  display: inline-block;
+  margin: 0 12px 0 0;
+}
+
+.hero-corporate a.button:any-link {
+  background-color: var(--color-crimson);
+  border: 2px solid var(--color-crimson);
+  color: var(--color-white);
+  border-radius: 5px;
+  padding: 10px 20px;
+  font-weight: 600;
+  font-size: 1rem;
+  text-transform: none;
+  letter-spacing: normal;
+  transition: background-color 0.3s ease-out;
+  background-image: none;
+}
+
+.hero-corporate a.button:any-link:hover {
+  background-color: var(--color-crimson-hover);
+  border-color: var(--color-crimson-hover);
+  transform: none;
+  box-shadow: none;
+}
+
+.hero-corporate a.button:any-link::after {
+  display: none;
+}
+
+/* Secondary button (News) */
+.hero-corporate .button-container + .button-container a.button:any-link {
+  background-color: transparent;
+  border-color: var(--color-crimson);
+  color: var(--color-crimson);
+}
+
+.hero-corporate .button-container + .button-container a.button:any-link:hover {
+  background-color: var(--color-crimson-hover);
+  border-color: var(--color-crimson-hover);
+  color: var(--color-white);
+}
+
+@media (width >= 900px) {
+  .hero-corporate {
+    flex-direction: row;
+    min-height: 500px;
+  }
+
+  /* Text left, image right */
+  .hero-corporate > div:first-child {
+    order: 2;
+  }
+
+  .hero-corporate > div:last-child {
+    order: 1;
+    padding: 60px 48px;
+  }
+
+  .hero-corporate h1 {
+    font-size: 3.125rem;
+  }
+}

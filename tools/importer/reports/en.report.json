@@ -1,0 +1,19 @@
+{
+  "status": "success",
+  "url": "https://www.astellas.com/en",
+  "path": "en",
+  "timestamp": "2026-04-13T14:26:38.411Z",
+  "title": "Homepage | Astellas",
+  "template": "homepage",
+  "blocks": [
+    "hero-corporate",
+    "teaser-announcement",
+    "cards-stories",
+    "cards-stories",
+    "cards-stories",
+    "teaser-highlight",
+    "teaser-feature",
+    "teaser-feature",
+    "teaser-banner"
+  ]
+}

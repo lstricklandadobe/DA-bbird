@@ -1,0 +1,31 @@
+{
+  "variantName": "teaser-highlight",
+  "baseBlock": "teaser",
+  "version": "1.0.0",
+  "created": "2026-04-13T13:00:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.astellas.com/en",
+    "originPage": "Astellas global homepage",
+    "blockPosition": "middle"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "colored",
+    "density": "spacious",
+    "purpose": "company-about",
+    "imagePattern": "large"
+  },
+  "contentPattern": {
+    "structure": "heading + description + CTA + image",
+    "buttonCount": 1,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": ["about company sections", "highlight sections with accent background", "brand showcase"],
+    "notSuitableFor": ["light background teasers", "multiple stacked cards"]
+  },
+  "usage": {
+    "pagesUsing": ["/en"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-13T13:00:00.000Z"
+  }
+}

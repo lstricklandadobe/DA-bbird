@@ -1,0 +1,31 @@
+{
+  "variantName": "teaser-banner",
+  "baseBlock": "teaser",
+  "version": "1.0.0",
+  "created": "2026-04-13T13:00:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.astellas.com/en",
+    "originPage": "Astellas global homepage",
+    "blockPosition": "bottom"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "spacious",
+    "purpose": "careers-banner",
+    "imagePattern": "background-image"
+  },
+  "contentPattern": {
+    "structure": "background-image + heading + description + CTA",
+    "buttonCount": 1,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": ["careers sections", "CTA banners with background images", "promotional sections"],
+    "notSuitableFor": ["inline content cards", "light background teasers"]
+  },
+  "usage": {
+    "pagesUsing": ["/en"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-13T13:00:00.000Z"
+  }
+}

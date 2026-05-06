@@ -1,0 +1,39 @@
+{
+  "variantName": "hero-corporate",
+  "baseBlock": "hero",
+  "version": "1.0.0",
+  "created": "2026-04-13T13:00:00.000Z",
+  "sourceContext": {
+    "originUrl": "https://www.astellas.com/en",
+    "originPage": "Astellas global homepage",
+    "blockPosition": "top"
+  },
+  "visualCharacteristics": {
+    "colorScheme": "dark",
+    "density": "spacious",
+    "purpose": "corporate-hero",
+    "imagePattern": "background-video"
+  },
+  "contentPattern": {
+    "structure": "heading + paragraph + 2 CTAs",
+    "buttonCount": 2,
+    "imageCount": 1
+  },
+  "reuseGuidance": {
+    "suitableFor": [
+      "corporate homepages",
+      "landing pages with background video/image",
+      "pages with prominent hero sections"
+    ],
+    "notSuitableFor": [
+      "simple text-only pages",
+      "blog articles",
+      "product detail pages"
+    ]
+  },
+  "usage": {
+    "pagesUsing": ["/en"],
+    "reuseCount": 1,
+    "lastUsed": "2026-04-13T13:00:00.000Z"
+  }
+}
